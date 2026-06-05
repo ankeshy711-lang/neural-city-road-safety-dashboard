@@ -59,10 +59,21 @@ function App() {
               }
             >
               <option value="All">All Cities</option>
-              <option value="Bengaluru">Bengaluru</option>
-              <option value="Vizag">Vizag</option>
-              <option value="Indore">Indore</option>
-              <option value="Delhi">Delhi</option>
+<option value="Jaipur">Jaipur</option>
+<option value="Kochi">Kochi</option>
+<option value="Thrissur">Thrissur</option>
+<option value="Kollam">Kollam</option>
+<option value="Kozhikode">Kozhikode</option>
+<option value="Thiruvananthapuram">Thiruvananthapuram</option>
+<option value="Kannur">Kannur</option>
+<option value="Kanpur">Kanpur</option>
+<option value="Vijayawada">Vijayawada</option>
+<option value="Lucknow">Lucknow</option>
+<option value="Prayagraj">Prayagraj</option>
+<option value="Vishakhapatnam">Vishakhapatnam</option>
+<option value="Nagpur">Nagpur</option>
+<option value="Kolkata">Kolkata</option>
+<option value="Raipur">Raipur</option>
             </select>
           </div>
 
